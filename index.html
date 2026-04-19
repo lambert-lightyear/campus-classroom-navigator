@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>教学楼室内导航 V1</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- 先引入Three.js，再引入OrbitControls -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+  <div id="three-container" class="three-map"></div>
+  
+  <div class="container">
+    <h1>教学楼室内导航 V1</h1>
+
+    <div class="control">
+      <label>起点：</label>
+      <select id="start"></select>
+
+      <label>终点：</label>
+      <select id="end"></select>
+
+      <button onclick="findPath()">开始导航</button>
+    </div>
+
+    <div id="map" class="map">
+      <!-- 平面图会在这里显示 -->
+    </div>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
